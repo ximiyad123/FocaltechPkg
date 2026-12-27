@@ -21,7 +21,6 @@ Protocol and wiring come from garnet-linux/linux (focaltech_ft3683g.c and the ga
 - Secure firmware must allow the application processor to use these GPIOs.
 
 ## Build
-    cp -r FocalTechPkg $WORKSPACE/
     build -a AARCH64 -t GCC5 -b RELEASE -p FocalTechPkg/FocalTechPkg.dsc
 Built here with edk2-stable202411 and GCC 13.3.
 
