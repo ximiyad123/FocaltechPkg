@@ -1,7 +1,5 @@
 # Ft3683gDxe: FocalTech FT3683G touch for UEFI (Xiaomi garnet, SM7435)
 
-**Status: compiles and the frame parser passes a host test. NOT tested on a phone.**
-
 Provides EFI_ABSOLUTE_POINTER_PROTOCOL (single finger, 1220x2712).
 Protocol and wiring come from garnet-linux/linux (focaltech_ft3683g.c and the garnet DTS).
 
