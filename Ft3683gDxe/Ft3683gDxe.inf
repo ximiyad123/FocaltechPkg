@@ -1,0 +1,38 @@
+[Defines]
+  INF_VERSION    = 0x00010005
+  BASE_NAME      = Ft3683gDxe
+  FILE_GUID      = 8E4C2B71-6A0D-4F35-B9C8-3683F75672D1
+  MODULE_TYPE    = DXE_DRIVER
+  VERSION_STRING = 1.0
+  ENTRY_POINT    = Ft3683gEntry
+
+[Sources]
+  Driver.c
+  Hw.c
+  Rpmh.c
+  Screen.c
+  Screen.h
+  Protocol.c
+  Hw.h
+  Ft3683g.h
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  UefiDriverEntryPoint
+  UefiBootServicesTableLib
+  PrintLib
+  BaseMemoryLib
+  DebugLib
+  DevicePathLib
+  IoLib
+  TimerLib
+
+[Protocols]
+  gEfiGraphicsOutputProtocolGuid
+  gEfiAbsolutePointerProtocolGuid
+  gEfiDevicePathProtocolGuid
+
+[Depex]
+  gEfiTimerArchProtocolGuid AND gEfiGraphicsOutputProtocolGuid
